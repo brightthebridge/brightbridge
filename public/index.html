@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f8fb"><title>Bright Bridge — Support, connected</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<div id="login" class="login-shell">
+  <div class="login-brand"><span class="brand-mark">b</span> bright<span>bridge</span></div>
+  <div class="login-card">
+    <div class="eyebrow">A calmer way to connect</div><h1>Every connection<br>moves you forward.</h1>
+    <p class="muted">Find autism-focused resources, meet community members, and explore provider directories.</p>
+    <div class="auth-tabs"><button id="tab-login" class="active">Log in</button><button id="tab-signup">Create account</button></div>
+    <div id="name-field" class="auth-field hidden"><label for="account-name">Your name</label><input id="account-name" autocomplete="name" maxlength="80" placeholder="Name"></div>
+    <div class="auth-field"><label for="account-email">Email</label><input id="account-email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+    <div id="role-field" class="auth-field hidden"><label for="account-role">I am a</label><select id="account-role"><option value="individual">Autistic individual · adult</option><option value="caregiver">Parent or caregiver</option></select></div>
+    <div class="auth-field"><label for="account-password">Password</label><input id="account-password" type="password" autocomplete="current-password" placeholder="At least 12 characters"></div>
+    <label id="adult-confirm-field" class="confirm-field hidden"><input id="adult-confirm" type="checkbox"> I am an adult, or a parent/guardian creating this account.</label>
+    <button id="auth-submit" class="button primary full">Log in <span>→</span></button>
+    <div class="demo-note"><span class="dot"></span> This GitHub project stores accounts on its server. Email recovery must be configured separately.</div>
+    <div class="login-foot">One platform. Every connection. Brighter possibilities.</div>
+  </div>
+  <div class="login-aside"><div class="aside-art"><div class="sun"></div><div class="path-line"></div><div class="hill hill-one"></div><div class="hill hill-two"></div><div class="aside-copy"><span>UNITED STATES DIRECTORY</span><h2>Find support<br>and your people.</h2></div></div></div>
+</div>
+<div id="app" class="app hidden">
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">b</span><span>bright<span>bridge</span></span></a><div class="workspace-label">YOUR SPACE</div>
+    <nav class="side-nav"><button class="nav-item active" data-page="home"><span class="nav-icon">⌂</span>Home</button><button class="nav-item" data-page="providers"><span class="nav-icon">⌕</span>Find providers</button><button class="nav-item" data-page="community"><span class="nav-icon">◉</span>Community & messages</button><button class="nav-item" data-page="assistant"><span class="nav-icon">✦</span>Ask Bright Bridge</button></nav>
+    <div class="side-spacer"></div><div class="sidebar-card"><div class="mini-orbit">✳</div><strong>Connection at your pace.</strong><p>Choose what feels useful today.</p><button class="text-button" data-page="community">Meet the community →</button></div><button class="nav-item" data-page="profile"><span class="nav-icon">⚙</span>Privacy & profile</button>
+    <div class="side-bottom"><span class="secure-mark">✓</span><span>Private by design<br><small>Your choices matter</small></span></div>
+  </aside>
+  <main class="main"><header class="topbar"><div class="mobile-brand"><span class="brand-mark">b</span> bright<span>bridge</span></div><div class="crumb">Your space <span>/</span> <b id="crumb-page">Home</b></div><div class="top-actions"><div class="demo-pill"><span class="dot"></span> Local MVP</div><button class="avatar" id="avatar" aria-label="Open profile">A</button></div></header><div id="content" class="content"></div></main>
+  <nav class="mobile-nav"><button class="active" data-page="home"><span>⌂</span>Home</button><button data-page="providers"><span>⌕</span>Providers</button><button data-page="community"><span>◉</span>Community</button><button data-page="assistant"><span>✦</span>Ask</button><button data-page="profile"><span>⚙</span>Profile</button></nav>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div><script src="/app.js"></script>
+</body></html>
